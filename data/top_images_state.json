@@ -551,7 +551,8 @@
       "https://live.staticflickr.com/65535/55701712008_415c3db2f3_b.jpg",
       "https://live.staticflickr.com/65535/55703085685_7e463b444b_b.jpg",
       "https://live.staticflickr.com/65535/55702954267_577a64772b_b.jpg",
-      "https://live.staticflickr.com/65535/55705002883_199a721719_b.jpg"
+      "https://live.staticflickr.com/65535/55705002883_199a721719_b.jpg",
+      "https://live.staticflickr.com/65535/55706158086_a0195e7542_b.jpg"
     ],
     "landscape": [
       "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mount_Rainier_from_above_Myrtle_Falls_in_August.JPG",
@@ -1104,7 +1105,8 @@
       "https://live.staticflickr.com/65535/55701976383_5f9f87945e_b.jpg",
       "https://live.staticflickr.com/65535/55703206754_f1108919d4_b.jpg",
       "https://live.staticflickr.com/65535/55704118608_93ee2f34bf_b.jpg",
-      "https://live.staticflickr.com/65535/55705173683_02ae316046_b.jpg"
+      "https://live.staticflickr.com/65535/55705173683_02ae316046_b.jpg",
+      "https://live.staticflickr.com/65535/55704737637_02833309ab_b.jpg"
     ],
     "animals": [
       "https://upload.wikimedia.org/wikipedia/commons/4/40/Siberischer_tiger_de_edit02.jpg",
@@ -1657,7 +1659,8 @@
       "https://live.staticflickr.com/65535/55701882551_54fea38eb6_b.jpg",
       "https://live.staticflickr.com/65535/55703238954_b14e8fd11b_b.jpg",
       "https://live.staticflickr.com/65535/55704389190_4490cffc36_b.jpg",
-      "https://live.staticflickr.com/65535/55705405090_9680001e6b_b.jpg"
+      "https://live.staticflickr.com/65535/55705405090_9680001e6b_b.jpg",
+      "https://live.staticflickr.com/65535/55706157116_8200242d2f_b.jpg"
     ]
   },
   "chosen_by_slot": {
@@ -4415,6 +4418,11 @@
       "space": "https://live.staticflickr.com/65535/55705002883_199a721719_b.jpg",
       "landscape": "https://live.staticflickr.com/65535/55705173683_02ae316046_b.jpg",
       "animals": "https://live.staticflickr.com/65535/55705405090_9680001e6b_b.jpg"
+    },
+    "41601": {
+      "space": "https://live.staticflickr.com/65535/55706158086_a0195e7542_b.jpg",
+      "landscape": "https://live.staticflickr.com/65535/55704737637_02833309ab_b.jpg",
+      "animals": "https://live.staticflickr.com/65535/55706157116_8200242d2f_b.jpg"
     }
   }
 }
